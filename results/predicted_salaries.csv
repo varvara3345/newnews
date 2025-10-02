@@ -1,0 +1,6 @@
+id,name,salary_from,salary_to,salary_mean,city,skills,description,predicted_salary
+1,Python Developer,140000,160000,150000,Moscow,Python;Django;SQL,Develop backend services,150000.0
+2,Data Scientist,170000,190000,180000,SPb,Python;ML;Pandas,Build ML models,141949.98715844227
+3,Frontend Developer,110000,130000,120000,Minsk,JavaScript;React;CSS,Develop frontend apps,120000.0
+4,QA Engineer,90000,110000,100000,Kazan,Testing;Selenium;SQL,Test web applications,100000.0
+5,DevOps Engineer,160000,180000,170000,Remote,Docker;Kubernetes;CI/CD,Maintain CI/CD pipelines,170000.0
